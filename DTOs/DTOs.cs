@@ -1,4 +1,4 @@
-﻿namespace N10.DTOs;
+﻿namespace Reback.DTOs;
 
 // RESULT |Simple non-generic result
 public record Result(bool Success, string Message)

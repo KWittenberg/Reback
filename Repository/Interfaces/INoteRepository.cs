@@ -1,4 +1,4 @@
-﻿namespace N10.Repository.Interfaces;
+﻿namespace Reback.Repository.Interfaces;
 
 public interface INoteRepository
 {

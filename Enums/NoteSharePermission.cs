@@ -1,4 +1,4 @@
-﻿namespace N10.Enums;
+﻿namespace Reback.Enums;
 
 public enum NoteSharePermission
 {

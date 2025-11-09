@@ -1,6 +1,6 @@
 ﻿using System.Text.RegularExpressions;
 
-namespace N10.Services;
+namespace Reback.Services;
 
 //public class MovieLibraryService(IHttpClientFactory httpClientFactory) : BackgroundService, IMovieLibraryService
 public class MovieService(IOptions<TmdbOptions> tmdb) : IMovieService

@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Components;
 using Microsoft.AspNetCore.Identity;
-using N10.Data;
+using Reback.Data;
 
-namespace N10.Components.Account
+namespace Reback.Components.Account
 {
     internal sealed class IdentityRedirectManager(NavigationManager navigationManager)
     {

@@ -1,4 +1,4 @@
-﻿namespace N10.Services;
+﻿namespace Reback.Services;
 
 public class TmdbService(HttpClient client, IOptions<TmdbOptions> options) : ITmdbService
 {

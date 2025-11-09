@@ -1,4 +1,4 @@
-﻿namespace N10.Extensions;
+﻿namespace Reback.Extensions;
 
 public static class ConfigureServices
 {

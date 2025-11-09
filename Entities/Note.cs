@@ -1,4 +1,4 @@
-﻿namespace N10.Entities;
+﻿namespace Reback.Entities;
 
 public class Note : BaseAuditableEntity<Guid>
 {

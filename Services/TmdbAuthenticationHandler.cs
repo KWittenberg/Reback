@@ -1,6 +1,6 @@
 ﻿using System.Net.Http.Headers;
 
-namespace N10.Services;
+namespace Reback.Services;
 
 public class TmdbAuthenticationHandler(IOptions<TmdbOptions> options) : DelegatingHandler
 {

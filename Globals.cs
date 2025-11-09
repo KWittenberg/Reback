@@ -1,4 +1,4 @@
-﻿namespace N10;
+﻿namespace Reback;
 
 public static class Globals
 {

@@ -1,4 +1,4 @@
-﻿namespace N10.Models;
+﻿namespace Reback.Models;
 
 public class SeedDemoUsers
 {

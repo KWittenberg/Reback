@@ -1,4 +1,4 @@
-﻿namespace N10.DTOs;
+﻿namespace Reback.DTOs;
 
 public sealed class RegisterInput
 {

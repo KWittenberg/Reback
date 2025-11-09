@@ -3,7 +3,7 @@ using MailKit.Security;
 using MimeKit;
 using MimeKit.Text;
 
-namespace N10.Services;
+namespace Reback.Services;
 
 public class EmailService(IOptions<GmailOptions> gmail) : IEmailService
 {

@@ -1,4 +1,4 @@
-﻿namespace N10.Services;
+﻿namespace Reback.Services;
 
 public class AppState(AuthenticationStateProvider authStateProvider,
                         UserManager<ApplicationUser> userManager,

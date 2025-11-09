@@ -1,4 +1,4 @@
-namespace N10.Data;
+namespace Reback.Data;
 
 public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options, IHttpContextAccessor contextAccessor)
     : IdentityDbContext<ApplicationUser, IdentityRole<Guid>, Guid>(options)

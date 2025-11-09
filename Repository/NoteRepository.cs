@@ -1,4 +1,4 @@
-﻿namespace N10.Repository;
+﻿namespace Reback.Repository;
 
 public class NoteRepository(IDbContextFactory<ApplicationDbContext> context) : INoteRepository
 {

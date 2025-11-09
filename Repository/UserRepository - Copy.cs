@@ -1,4 +1,4 @@
-﻿//namespace N10.Repository;
+﻿//namespace Reback.Repository;
 
 //public class UserRepositoryOld(IDbContextFactory<ApplicationDbContext> dbFactory,
 //                            ApplicationDbContext context,

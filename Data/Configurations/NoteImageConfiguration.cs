@@ -1,4 +1,4 @@
-﻿namespace N10.Data.Configurations;
+﻿namespace Reback.Data.Configurations;
 
 public class NoteImageConfiguration : IEntityTypeConfiguration<NoteImage>
 {

@@ -1,6 +1,6 @@
 ﻿using System.Text.Json.Serialization;
 
-namespace N10.Models.Tmdb;
+namespace Reback.Models.Tmdb;
 
 public class TmdbDetails
 {

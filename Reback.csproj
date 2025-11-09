@@ -4,7 +4,7 @@
 		<TargetFramework>net10.0</TargetFramework>
 		<Nullable>enable</Nullable>
 		<ImplicitUsings>enable</ImplicitUsings>
-		<UserSecretsId>aspnet-N10-24e38f3c-9622-482a-bffb-bb0119956146</UserSecretsId>
+		<UserSecretsId>aspnet-Reback-24e38f3c-9622-482a-bffb-bb0119956146</UserSecretsId>
 		<BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
 	</PropertyGroup>
 

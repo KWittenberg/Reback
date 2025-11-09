@@ -1,4 +1,4 @@
-﻿namespace N10.Services.Interfaces;
+﻿namespace Reback.Services.Interfaces;
 
 public interface ISeedService
 {

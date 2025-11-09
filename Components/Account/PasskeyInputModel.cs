@@ -1,4 +1,4 @@
-namespace N10.Components.Account
+namespace Reback.Components.Account
 {
     public class PasskeyInputModel
     {

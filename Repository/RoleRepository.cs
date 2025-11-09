@@ -1,4 +1,4 @@
-﻿namespace N10.Repository;
+﻿namespace Reback.Repository;
 
 public class RoleRepository(RoleManager<IdentityRole<Guid>> roleManager, IValidator<RoleInput> validator) : IRoleRepository
 {

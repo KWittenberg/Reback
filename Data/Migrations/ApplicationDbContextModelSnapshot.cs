@@ -4,11 +4,11 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
-using N10.Data;
+using Reback.Data;
 
 #nullable disable
 
-namespace N10.Data.Migrations
+namespace Reback.Data.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
     partial class ApplicationDbContextModelSnapshot : ModelSnapshot
@@ -173,7 +173,7 @@ namespace N10.Data.Migrations
                     b.ToTable("AspNetUserTokens", (string)null);
                 });
 
-            modelBuilder.Entity("N10.Entities.ApplicationUser", b =>
+            modelBuilder.Entity("Reback.Entities.ApplicationUser", b =>
                 {
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
@@ -303,7 +303,7 @@ namespace N10.Data.Migrations
                     b.ToTable("AspNetUsers", (string)null);
                 });
 
-            modelBuilder.Entity("N10.Entities.BaseAttachmentEntity", b =>
+            modelBuilder.Entity("Reback.Entities.BaseAttachmentEntity", b =>
                 {
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
@@ -354,7 +354,7 @@ namespace N10.Data.Migrations
                     b.UseTpcMappingStrategy();
                 });
 
-            modelBuilder.Entity("N10.Entities.BaseImageEntity", b =>
+            modelBuilder.Entity("Reback.Entities.BaseImageEntity", b =>
                 {
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
@@ -411,7 +411,7 @@ namespace N10.Data.Migrations
                     b.UseTpcMappingStrategy();
                 });
 
-            modelBuilder.Entity("N10.Entities.Note", b =>
+            modelBuilder.Entity("Reback.Entities.Note", b =>
                 {
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
@@ -473,7 +473,7 @@ namespace N10.Data.Migrations
                     b.ToTable("Notes");
                 });
 
-            modelBuilder.Entity("N10.Entities.NoteFolder", b =>
+            modelBuilder.Entity("Reback.Entities.NoteFolder", b =>
                 {
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
@@ -521,7 +521,7 @@ namespace N10.Data.Migrations
                     b.ToTable("NoteFolders");
                 });
 
-            modelBuilder.Entity("N10.Entities.NoteShare", b =>
+            modelBuilder.Entity("Reback.Entities.NoteShare", b =>
                 {
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
@@ -553,9 +553,9 @@ namespace N10.Data.Migrations
                     b.ToTable("NoteShares");
                 });
 
-            modelBuilder.Entity("N10.Entities.NoteAttachment", b =>
+            modelBuilder.Entity("Reback.Entities.NoteAttachment", b =>
                 {
-                    b.HasBaseType("N10.Entities.BaseAttachmentEntity");
+                    b.HasBaseType("Reback.Entities.BaseAttachmentEntity");
 
                     b.Property<Guid?>("ApplicationUserId")
                         .HasColumnType("uniqueidentifier");
@@ -570,9 +570,9 @@ namespace N10.Data.Migrations
                     b.ToTable("NoteAttachments");
                 });
 
-            modelBuilder.Entity("N10.Entities.NoteImage", b =>
+            modelBuilder.Entity("Reback.Entities.NoteImage", b =>
                 {
-                    b.HasBaseType("N10.Entities.BaseImageEntity");
+                    b.HasBaseType("Reback.Entities.BaseImageEntity");
 
                     b.Property<Guid?>("ApplicationUserId")
                         .HasColumnType("uniqueidentifier");
@@ -598,7 +598,7 @@ namespace N10.Data.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserClaim<System.Guid>", b =>
                 {
-                    b.HasOne("N10.Entities.ApplicationUser", null)
+                    b.HasOne("Reback.Entities.ApplicationUser", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -607,7 +607,7 @@ namespace N10.Data.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserLogin<System.Guid>", b =>
                 {
-                    b.HasOne("N10.Entities.ApplicationUser", null)
+                    b.HasOne("Reback.Entities.ApplicationUser", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -616,7 +616,7 @@ namespace N10.Data.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserPasskey<System.Guid>", b =>
                 {
-                    b.HasOne("N10.Entities.ApplicationUser", null)
+                    b.HasOne("Reback.Entities.ApplicationUser", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -671,7 +671,7 @@ namespace N10.Data.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("N10.Entities.ApplicationUser", null)
+                    b.HasOne("Reback.Entities.ApplicationUser", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -680,21 +680,21 @@ namespace N10.Data.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserToken<System.Guid>", b =>
                 {
-                    b.HasOne("N10.Entities.ApplicationUser", null)
+                    b.HasOne("Reback.Entities.ApplicationUser", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
                 });
 
-            modelBuilder.Entity("N10.Entities.Note", b =>
+            modelBuilder.Entity("Reback.Entities.Note", b =>
                 {
-                    b.HasOne("N10.Entities.ApplicationUser", "ApplicationUser")
+                    b.HasOne("Reback.Entities.ApplicationUser", "ApplicationUser")
                         .WithMany()
                         .HasForeignKey("ApplicationUserId")
                         .OnDelete(DeleteBehavior.Restrict);
 
-                    b.HasOne("N10.Entities.NoteFolder", "NoteFolder")
+                    b.HasOne("Reback.Entities.NoteFolder", "NoteFolder")
                         .WithMany("Notes")
                         .HasForeignKey("NoteFolderId")
                         .OnDelete(DeleteBehavior.Cascade);
@@ -704,14 +704,14 @@ namespace N10.Data.Migrations
                     b.Navigation("NoteFolder");
                 });
 
-            modelBuilder.Entity("N10.Entities.NoteFolder", b =>
+            modelBuilder.Entity("Reback.Entities.NoteFolder", b =>
                 {
-                    b.HasOne("N10.Entities.ApplicationUser", "ApplicationUser")
+                    b.HasOne("Reback.Entities.ApplicationUser", "ApplicationUser")
                         .WithMany()
                         .HasForeignKey("ApplicationUserId")
                         .OnDelete(DeleteBehavior.Restrict);
 
-                    b.HasOne("N10.Entities.NoteFolder", "ParentFolder")
+                    b.HasOne("Reback.Entities.NoteFolder", "ParentFolder")
                         .WithMany("SubFolders")
                         .HasForeignKey("ParentFolderId")
                         .OnDelete(DeleteBehavior.NoAction);
@@ -721,21 +721,21 @@ namespace N10.Data.Migrations
                     b.Navigation("ParentFolder");
                 });
 
-            modelBuilder.Entity("N10.Entities.NoteShare", b =>
+            modelBuilder.Entity("Reback.Entities.NoteShare", b =>
                 {
-                    b.HasOne("N10.Entities.ApplicationUser", "ApplicationUser")
+                    b.HasOne("Reback.Entities.ApplicationUser", "ApplicationUser")
                         .WithMany()
                         .HasForeignKey("ApplicationUserId")
                         .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
-                    b.HasOne("N10.Entities.Note", "Note")
+                    b.HasOne("Reback.Entities.Note", "Note")
                         .WithMany("Shares")
                         .HasForeignKey("NoteId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("N10.Entities.ApplicationUser", "SharedWithUser")
+                    b.HasOne("Reback.Entities.ApplicationUser", "SharedWithUser")
                         .WithMany()
                         .HasForeignKey("SharedWithUserId")
                         .OnDelete(DeleteBehavior.Restrict)
@@ -748,14 +748,14 @@ namespace N10.Data.Migrations
                     b.Navigation("SharedWithUser");
                 });
 
-            modelBuilder.Entity("N10.Entities.NoteAttachment", b =>
+            modelBuilder.Entity("Reback.Entities.NoteAttachment", b =>
                 {
-                    b.HasOne("N10.Entities.ApplicationUser", "ApplicationUser")
+                    b.HasOne("Reback.Entities.ApplicationUser", "ApplicationUser")
                         .WithMany()
                         .HasForeignKey("ApplicationUserId")
                         .OnDelete(DeleteBehavior.Restrict);
 
-                    b.HasOne("N10.Entities.Note", "Note")
+                    b.HasOne("Reback.Entities.Note", "Note")
                         .WithMany("Attachments")
                         .HasForeignKey("NoteId")
                         .OnDelete(DeleteBehavior.Cascade);
@@ -765,14 +765,14 @@ namespace N10.Data.Migrations
                     b.Navigation("Note");
                 });
 
-            modelBuilder.Entity("N10.Entities.NoteImage", b =>
+            modelBuilder.Entity("Reback.Entities.NoteImage", b =>
                 {
-                    b.HasOne("N10.Entities.ApplicationUser", "ApplicationUser")
+                    b.HasOne("Reback.Entities.ApplicationUser", "ApplicationUser")
                         .WithMany()
                         .HasForeignKey("ApplicationUserId")
                         .OnDelete(DeleteBehavior.Restrict);
 
-                    b.HasOne("N10.Entities.Note", "Note")
+                    b.HasOne("Reback.Entities.Note", "Note")
                         .WithMany("Images")
                         .HasForeignKey("NoteId")
                         .OnDelete(DeleteBehavior.Cascade);
@@ -782,7 +782,7 @@ namespace N10.Data.Migrations
                     b.Navigation("Note");
                 });
 
-            modelBuilder.Entity("N10.Entities.Note", b =>
+            modelBuilder.Entity("Reback.Entities.Note", b =>
                 {
                     b.Navigation("Attachments");
 
@@ -791,7 +791,7 @@ namespace N10.Data.Migrations
                     b.Navigation("Shares");
                 });
 
-            modelBuilder.Entity("N10.Entities.NoteFolder", b =>
+            modelBuilder.Entity("Reback.Entities.NoteFolder", b =>
                 {
                     b.Navigation("Notes");
 
