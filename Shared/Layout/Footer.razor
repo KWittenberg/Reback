@@ -1,0 +1,19 @@
+<footer class="footer">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12 text-center">
+                @FullYear
+                &copy; Reback. Crafted by
+                <iconify-icon
+                    icon="iconamoon:heart-duotone"
+                    class="fs-18 align-middle text-danger"></iconify-icon>
+                @* <a href="https://kwittenberg.github.io/Portfolio/" class="fw-bold footer-text" target="_blank">K. Wittenberg</a> *@
+                <a href="https://kwittenberg.github.io/Portfolio/">K. Wittenberg</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+@code {
+    public string FullYear = DateTime.Now.Year.ToString();
+}

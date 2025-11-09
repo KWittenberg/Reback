@@ -1,6 +1,7 @@
 ﻿@page "/admin/users"
 @attribute [Authorize(Roles = "Admin")]
 @inject IUserRepository Repository
+@inject IJSRuntime JsRuntime;
 
 <title>@Title</title>
 
@@ -100,6 +101,16 @@ else
     #region ---> INITIALIZATION
     protected override async Task OnInitializedAsync() => await LoadEntities();
 
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            await JsRuntime.InvokeVoidAsync("loadTheme");
+            await JsRuntime.InvokeVoidAsync("loadApps");
+        }
+    }
+    
+    
     async Task LoadEntities()
     {
         Entities = await Repository.GetPagedAsync(0, PaginationState.ItemsPerPage, null, null, false);

@@ -77,13 +77,13 @@ style="background-image: url('@(string.IsNullOrEmpty(App?.Background?.ImageUrl) 
 
     protected override async Task OnAfterRenderAsync(bool firstRender)
     {
-        if (firstRender)
-        {
-            var theme = await JsRuntime.InvokeAsync<string>("getBootstrapTheme");
-            isDarkTheme = theme == "dark";
-            isInitialized = true;
-            StateHasChanged();
-        }
+        // if (firstRender)
+        // {
+        //     var theme = await JsRuntime.InvokeAsync<string>("getBootstrapTheme");
+        //     isDarkTheme = theme == "dark";
+        //     isInitialized = true;
+        //     StateHasChanged();
+        // }
     }
 
     async Task OnThemeToggle()
